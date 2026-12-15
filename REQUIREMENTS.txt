@@ -1,0 +1,8 @@
+# python 3.9
+river==0.21.2
+numpy
+pandas
+scipy
+matplotlib
+scikit-posthocs
+jupyter

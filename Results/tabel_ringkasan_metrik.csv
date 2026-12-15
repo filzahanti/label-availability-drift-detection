@@ -1,0 +1,7 @@
+detector,TPD_real,TDD_real,FAR_real,TPD_virtual,TDD_virtual,FAR_virtual
+ADWIN,1.0,7.0,0.818,3.0,8.5,0.75
+DDM,1.0,2.0,0.5,2.0,3.0,0.333
+PageHinkley,0.0,5.0,0.8,1.0,7.0,0.757
+KSWIN,0.0,6.0,1.0,4.0,10.0,0.667
+KS_Test,0.0,0.0,0.0,4.0,6.0,0.314
+MMD,0.0,1.5,0.333,4.0,5.5,0.214
