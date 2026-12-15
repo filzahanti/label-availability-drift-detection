@@ -6,8 +6,8 @@ Six drift detectors (ADWIN, DDM, Page-Hinkley, KSWIN, KS_Test, MMD) are compared
 
 ## Structure
 
-- `notebooks/`: run in order from 01 to 05. Notebooks 01–03 run the experiments (several hours). Notebooks 04–05 compute the paper's tables from the CSV files (seconds).
-- `results/`: all result files. `results_all_datasets_MASTER.csv` contains all 5,400 runs.
+- `notebooks/`: run in order from 01 to 05. Notebooks 01-03 run the experiments (several hours). Notebooks 04–05 compute the paper's tables from the CSV files (seconds).
+- `results/`: all result files. `results_all_datasets_MASTER.csv` contains 5,400 runs.
 
 ## Usage
 
